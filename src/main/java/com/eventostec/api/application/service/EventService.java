@@ -3,8 +3,9 @@ package com.eventostec.api.service;
 import com.eventostec.api.domain.address.Address;
 import com.eventostec.api.domain.coupon.Coupon;
 import com.eventostec.api.domain.event.*;
-import com.eventostec.api.mappers.EventMapper;
 import com.eventostec.api.repositories.EventRepository;
+import com.eventostec.api.utils.mappers.EventMapper;
+
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
