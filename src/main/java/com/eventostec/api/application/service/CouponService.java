@@ -1,11 +1,13 @@
-package com.eventostec.api.service;
+package com.eventostec.api.application.service;
 
 import com.eventostec.api.domain.coupon.Coupon;
 import com.eventostec.api.domain.coupon.CouponRequestDTO;
 import com.eventostec.api.domain.event.Event;
-import com.eventostec.api.repositories.CouponRepository;
-import com.eventostec.api.repositories.EventRepository;
+import com.eventostec.api.adapters.outbound.repositories.CouponRepository;
+import com.eventostec.api.domain.event.EventRepository;
+
 import lombok.RequiredArgsConstructor;
+
 import org.springframework.stereotype.Service;
 
 import java.util.Date;

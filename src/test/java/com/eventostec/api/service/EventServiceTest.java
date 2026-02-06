@@ -38,10 +38,10 @@ class EventServiceTest {
     private CouponService couponService;
 
     @Mock
-    private EventRepository repository;
+    private JpaEventRepository repository;
 
     @InjectMocks
-    private EventService eventService;
+    private EventServiceImplementation eventService;
 
     private final String adminKey = "test-admin-key";
     private final String bucketName = "test-bucket";
@@ -49,7 +49,7 @@ class EventServiceTest {
     @BeforeEach
     void setUp() {
         MockitoAnnotations.openMocks(this);
-        eventService = new EventService(s3Client, addressService, couponService, repository);
+        eventService = new EventServiceImplementation(s3Client, addressService, couponService, repository);
         // Configurando valores diretamente nos atributos usando ReflectionTestUtils
         ReflectionTestUtils.setField(eventService, "adminKey", adminKey);
         ReflectionTestUtils.setField(eventService, "bucketName", bucketName);

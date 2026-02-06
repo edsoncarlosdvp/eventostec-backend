@@ -20,7 +20,7 @@ import java.util.UUID;
 @RequestMapping("/api/event")
 public class EventController {
 
-    private final EventService eventService;
+    private final EventServiceImplementation eventService;
 
     @PostMapping(consumes = "multipart/form-data")
     public ResponseEntity<Event> create(@Valid @ModelAttribute EventRequestDTO eventRequestDTO) {

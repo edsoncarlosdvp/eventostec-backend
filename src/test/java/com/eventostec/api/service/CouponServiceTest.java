@@ -22,7 +22,7 @@ class CouponServiceTest {
     private CouponRepository couponRepository;
 
     @Mock
-    private EventRepository eventRepository;
+    private JpaEventRepository eventRepository;
 
     @InjectMocks
     private CouponService couponService;

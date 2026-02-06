@@ -31,7 +31,7 @@ class EventControllerTest {
     private MockMvc mockMvc;
 
     @MockBean
-    private EventService eventService;
+    private EventServiceImplementation eventService;
 
     @Autowired
     private ObjectMapper objectMapper;
